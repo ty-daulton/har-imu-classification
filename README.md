@@ -1,9 +1,51 @@
 # HAR IMU Classification
 
-This repository contains an Applied Informatics coursework project on human activity recognition using IMU sensor data.
+This repository contains a human activity recognition (HAR) project using inertial measurement unit (IMU) sensor data.
 
-The project focuses on applying machine learning classification models to accelerometer and gyroscope signals to identify and compare different human activities.
+The project focuses on classifying human activities based on accelerometer and gyroscope signals collected from wearable sensors. It explores data preprocessing, feature extraction, and machine learning–based classification methods for activity recognition.
 
-The work emphasizes data preprocessing, feature extraction, model implementation, and evaluation of classification performance.
+## Dataset
 
-Author: Ty Daulton
+The dataset consists of IMU sensor recordings, including:
+- Accelerometer data
+- Gyroscope data
+
+The signals are segmented into time windows and labeled according to the performed activity.
+
+## Methods
+
+The project includes:
+- Signal preprocessing and normalization
+- Feature extraction from time-domain sensor data
+- Supervised machine learning classification
+
+Multiple classification models are evaluated to assess their ability to distinguish between different human activities.
+
+## Evaluation
+
+Model performance is assessed using:
+- Classification accuracy
+- Confusion matrices
+- Comparative analysis across models
+
+The evaluation highlights the impact of feature representation and model choice on recognition performance.
+
+## Technologies Used
+
+- Python
+- NumPy
+- Pandas
+- Scikit-learn
+- Matplotlib
+
+## Project Structure
+
+- Data loading and preprocessing
+- Feature extraction
+- Model training and evaluation
+- Result visualization
+
+## Notes
+
+- Sensor noise and subject variability affect classification performance.
+- The project is designed for experimentation with IMU-based activity recognition techniques.
